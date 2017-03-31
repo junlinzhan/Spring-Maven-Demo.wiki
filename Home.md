@@ -1,2 +1,1 @@
-Welcome to the Spring-Maven-Demo wiki!
-###Test Title
+### Welcome to the Spring-Maven-Demo wiki! ###
