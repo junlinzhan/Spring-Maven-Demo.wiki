@@ -12,7 +12,8 @@
 > ## 标题：
 >
 >      #表示 H1
->      ##表示 H2
+     ##表示 H2
+     ###表示 H3...
 >
 > ## 列表
 > markdown支持无序和有序列表
@@ -20,13 +21,13 @@
 >      ‘+’、‘-’、‘*’
 >
 > >      +   Red
-> >	 +   Green
-> >	 +   Blue
+	 +   Green
+	 +   Blue
 > > 有序列表使用数字加英文句号作为表示
-> >
+>
 > >      1. Red
-> >	 2. Green
-> >	 3. Blue 
+	 2. Green
+	 3. Blue 
 >
 > ## 代码块
 > 要在 Markdown 中建立代码区块很简单，只要简单地缩进 4 个空格或是 1 个制表符就可以(注意加上层次)
@@ -68,14 +69,17 @@
 > > 用"*"或"_"作为标识==em，用"**"或"__"作为标识==strong 语句前后都需要使用标识
 >
 > > *single asterisks* 
+>
 > > **double asterisks**
+>
 > > _single underscores_
+>
 > > __double underscores__
 >
 > >      *single asterisks*
-> >      **double asterisks**
-> >      _single underscores_
-> >      __double underscores__
+     **double asterisks**
+     _single underscores_
+     __double underscores__
 >
 > 关键字符处理
 >
