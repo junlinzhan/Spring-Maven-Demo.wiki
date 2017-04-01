@@ -68,9 +68,12 @@
 > 
 > > 用"*"或"_"作为标识==em，用"**"或"__"作为标识==strong 语句前后都需要使用标识
 >
-> > *single asterisks* 
+> > *single asterisks*
+> > 
 > > **double asterisks**
+> >
 > > _single underscores_
+> >
 > > __double underscores__
 
 > >      *single asterisks*
