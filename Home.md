@@ -13,12 +13,11 @@
 >
 >      #表示 H1
 >      ##表示 H2
->      ###表示 H3...cd existing_folder
-git init
-git remote add origin git@github.com:kanwangzjm/funiture.git
-git add .
-git commit
-git push -u origin master
+>      ###表示 H3...@Test
+	public void testGetUser() {
+		logger.info(userService.getUserById(103L).getUserName());
+		System.out.println("run.");
+	}
 
 
 > ## 列表
