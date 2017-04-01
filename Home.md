@@ -22,7 +22,7 @@
 >
 > >      +   Red
 > >      +   Green
-> >	 +   Blue
+> >      +   Blue
 
 > > 有序列表使用数字加英文句号作为表示
 >
@@ -36,11 +36,10 @@
 > > 这是一个普通段落：
 > >
 > >      这是一个代码区块。
->
+
 > ## 超链接
 > 超链接标记分两种：行内式和定义式；
 > 不管是哪一种，链接文字都是用 [方括号] 来标记
-> 
 >
 > 这是一个行内式链接：[sms.sf-express.com](http://sms.sf-express.com "SMS系统").
 > >
@@ -62,25 +61,22 @@
 > > 用三个以上的星号、减号、底线来建立一个分隔线
 >
 > >      ---
-     ***
-     ___
->
+> >      ***
+> >      ___
+
 > 强调语句
 > 
 > > 用"*"或"_"作为标识==em，用"**"或"__"作为标识==strong 语句前后都需要使用标识
 >
 > > *single asterisks* 
->
 > > **double asterisks**
->
 > > _single underscores_
->
 > > __double underscores__
->
+
 > >      *single asterisks*
-     **double asterisks**
-     _single underscores_
-     __double underscores__
+> >      **double asterisks**
+> >      _single underscores_
+> >      __double underscores__
 >
 > 关键字符处理
 >
