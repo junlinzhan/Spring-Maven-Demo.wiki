@@ -13,13 +13,13 @@
 >
 >      #表示 H1
 >      ##表示 H2
->      ###表示 H3...
-cd existing_folder
+>      ###表示 H3...cd existing_folder
 git init
 git remote add origin git@github.com:kanwangzjm/funiture.git
 git add .
 git commit
 git push -u origin master
+
 
 > ## 列表
 > markdown支持无序和有序列表
